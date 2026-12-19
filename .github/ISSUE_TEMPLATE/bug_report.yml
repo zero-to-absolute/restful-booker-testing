@@ -96,11 +96,14 @@ body:
     validations:
       required: true
 
-  - type: textarea
+  - type: dropdown
     id: reproducibility
     attributes:
       label: Воспроизводимость
-      description: Укажи число успешных воспроизведений из числа попыток и проверенные варианты запроса.
+      options:
+        - Всегда
+        - Иногда
+        - Однократно
     validations:
       required: true
 
