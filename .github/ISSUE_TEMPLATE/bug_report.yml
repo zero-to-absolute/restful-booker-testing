@@ -1,0 +1,111 @@
+name: Баг-репорт API
+description: Дефект, найденный при тестировании Restful Booker
+title: "[API] "
+labels: ["bug"]
+body:
+  - type: input
+    id: endpoint
+    attributes:
+      label: Метод и URL
+      placeholder: "GET https://example.com/resource/1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Окружение
+      value: |
+        Стенд:
+        API-клиент:
+        Дата проверки:
+    validations:
+      required: true
+
+  - type: textarea
+    id: preconditions
+    attributes:
+      label: Предусловия
+      description: Какие данные или состояние системы нужны для воспроизведения.
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: Данные запроса
+      description: Укажи параметры, значимые заголовки и тело запроса, если они используются.
+      render: text
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактический результат
+      description: Статус HTTP, тело ответа и наблюдаемое поведение.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемый результат
+      description: Ожидаемый статус и поведение API со ссылкой на основание.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Серьёзность (Severity)
+      options:
+        - Blocker
+        - Critical
+        - Major
+        - Minor
+        - Trivial
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Приоритет (Priority)
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Обоснование оценок
+      value: |
+        Severity:
+        Priority:
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: Воспроизводимость
+      description: Укажи число успешных воспроизведений из числа попыток и проверенные варианты запроса.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Вложения
+      description: Приложи скриншоты Postman или другие подтверждения результата.
